@@ -1,0 +1,22 @@
+![RAZLOM — Break it before the market does. Financial regression tests for Robinhood Chain.](https://raw.githubusercontent.com/Razlom-Labs/.github/main/profile/assets/impact.png)
+
+**Razlom Labs builds open-source regression tests for financial applications on Robinhood Chain.** We turn market events into small, repeatable checks for wallet balances, lending decisions and automated orders.
+
+### Where did the extra $3,000 come from?
+
+Ten tokens trade at $100 each. After a 4:1 stock split, each token represents four shares. The feed still quotes $100 **per token**. What should the wallet show?
+
+```diff
+  Before the split     10 tokens × $100        = $1,000
++ Reference wallet     10 tokens × $100        = $1,000
+- Faulty control       10 tokens × $100 × 4    = $4,000
+```
+
+The control deliberately counts the split twice. Both wallets saw the same inputs on local Anvil fixtures. The difference is a display error, not a trading gain.
+
+### Two more boundaries worth testing
+
+- **[A dividend with a late quote](https://github.com/Razlom-Labs/.github#a-dividend-with-a-late-quote)** — The feed is back online. Its last price still belongs to the old multiplier. Should the balance reappear?
+- **[A loan exactly at its limit](https://github.com/Razlom-Labs/.github#a-loan-exactly-at-its-limit)** — Two collateral values both round to $500. Only one makes the loan eligible for liquidation.
+
+[Inspect the recorded test outputs](https://github.com/Razlom-Labs/.github/blob/main/profile/observations.json) · [View the VRT transaction on Blockscout](https://robinhoodchain.blockscout.com/tx/0xcd4a80900f7bcbd373a3022d2b6d75196333c64dd96c2b029986318175de8180)

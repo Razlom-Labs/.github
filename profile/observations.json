@@ -1,0 +1,27 @@
+{
+  "source": "Selected fields from local RAZLOM reports. Synthetic prices and positions.",
+  "usd8_decimals": 8,
+  "runs": {
+    "reference": "2026-12-30T08:38:17.348Z",
+    "control": "2026-12-30T08:38:19.787Z",
+    "morpho": "2026-12-30T08:38:23.115Z"
+  },
+  "01-split": [
+    {"step": -2, "expected_usd8": "100000000000", "reference_usd8": "100000000000", "control_usd8": "100000000000"},
+    {"step": -1, "expected_usd8": "100000000000", "reference_usd8": "100000000000", "control_usd8": "100000000000"},
+    {"step": 0, "expected_usd8": "100000000000", "reference_usd8": "100000000000", "control_usd8": "400000000000"}
+  ],
+  "04-vrt-gap": [
+    {"step": -572, "paused": false, "quote_age_seconds": 0, "reference_usd8": "10001627888"},
+    {"step": -1, "paused": true, "quote_age_seconds": 571, "reference_usd8": null},
+    {"step": 0, "paused": true, "quote_age_seconds": 572, "reference_usd8": null},
+    {"step": 1, "paused": false, "quote_age_seconds": 573, "reference_usd8": null},
+    {"step": 2, "paused": false, "quote_age_seconds": 0, "reference_usd8": "10005267140"}
+  ],
+  "07-drawdown": [
+    {"step": 1, "debt_usd8": "40000000000", "collateral_usd8": "100000000000", "liquidatable": false},
+    {"step": 2, "debt_usd8": "40000000000", "collateral_usd8": "50000000000", "liquidatable": false},
+    {"step": 3, "debt_usd8": "40000000000", "collateral_usd8": "49999999990", "liquidatable": true},
+    {"step": 4, "debt_usd8": "40000000000", "collateral_usd8": "60000000000", "liquidatable": false}
+  ]
+}
