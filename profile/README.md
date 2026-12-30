@@ -2,6 +2,8 @@
 
 **Razlom Labs builds open-source regression tests for financial applications on Robinhood Chain.** We turn market events into small, repeatable checks for wallet balances, lending decisions and automated orders.
 
+**[Run RAZLOM locally](https://github.com/Razlom-Labs/razlom#from-source)** · [Write an adapter](https://github.com/Razlom-Labs/razlom#application-and-sdk) · [Propose a scenario](https://github.com/Razlom-Labs/razlom/issues/new?template=scenario.yml) · [CI results](https://github.com/Razlom-Labs/razlom/actions)
+
 ### Where did the extra $3,000 come from?
 
 Ten tokens trade at $100 each. After a 4:1 stock split, each token represents four shares. The feed still quotes $100 **per token**. What should the wallet show?
