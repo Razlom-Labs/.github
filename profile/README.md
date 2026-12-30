@@ -2,7 +2,7 @@
 
 **Razlom Labs builds open-source regression tests for financial applications on Robinhood Chain.** We turn market events into small, repeatable checks for wallet balances, lending decisions and automated orders.
 
-**[Run RAZLOM locally](https://github.com/Razlom-Labs/razlom#from-source)** · [Write an adapter](https://github.com/Razlom-Labs/razlom#application-and-sdk) · [Propose a scenario](https://github.com/Razlom-Labs/razlom/issues/new?template=scenario.yml) · [CI results](https://github.com/Razlom-Labs/razlom/actions)
+**[RAZLOM on npm](https://www.npmjs.com/package/razlom)** · [Source](https://github.com/Razlom-Labs/razlom) · [Write an adapter](https://github.com/Razlom-Labs/razlom#application-and-sdk) · [Propose a scenario](https://github.com/Razlom-Labs/razlom/issues/new?template=scenario.yml) · [CI results](https://github.com/Razlom-Labs/razlom/actions)
 
 ### Where did the extra $3,000 come from?
 
@@ -15,6 +15,14 @@ Ten tokens trade at $100 each. After a 4:1 stock split, each token represents fo
 ```
 
 The control deliberately counts the split twice. Both wallets saw the same inputs on local Anvil fixtures. The difference is a display error, not a trading gain.
+
+Reproduce it in an empty folder with Node 24 and npm on Windows or Linux x64:
+
+```sh
+npx --yes --ignore-scripts --include=optional razlom@0.1.0 demo
+```
+
+Open `artifacts/demo/report.html` or [replay the result offline](https://github.com/Razlom-Labs/razlom#try-from-npm).
 
 ### Two more boundaries worth testing
 
