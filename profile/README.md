@@ -2,7 +2,9 @@
 
 **Razlom Labs builds open-source regression tests for financial applications on Robinhood Chain.** We turn market events into small, repeatable checks for wallet balances, lending decisions and automated orders.
 
-**[RAZLOM on npm](https://www.npmjs.com/package/razlom)** · [Source](https://github.com/Razlom-Labs/razlom) · [Write an adapter](https://github.com/Razlom-Labs/razlom#application-and-sdk) · [Propose a scenario](https://github.com/Razlom-Labs/razlom/issues/new?template=scenario.yml) · [CI results](https://github.com/Razlom-Labs/razlom/actions)
+**[RAZLOM on npm](https://www.npmjs.com/package/razlom)** · [Source](https://github.com/Razlom-Labs/razlom) · [Website](https://razlomlabs.com/) · [Write an adapter](https://github.com/Razlom-Labs/razlom#application-and-sdk) · [Propose a scenario](https://github.com/Razlom-Labs/razlom/issues/new?template=scenario.yml) · [CI results](https://github.com/Razlom-Labs/razlom/actions)
+
+Official `$RZLM` contract on Robinhood Chain: [`0xBE69f2A82081E74cBE4B5a983a7C31871De75098`](https://robinhoodchain.blockscout.com/token/0xBE69f2A82081E74cBE4B5a983a7C31871De75098) · [razlomlabs.com/token](https://razlomlabs.com/token)
 
 ### Where did the extra $3,000 come from?
 
